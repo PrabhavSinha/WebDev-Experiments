@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Personalized Greeting</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <section class="container">
+    <h1>Greeting Generator</h1>
+
+    <div class="form">
+      <input type="text" id="name" placeholder="Enter your name">
+      
+      <select id="mood">
+        <option value="">Select your mood</option>
+        <option value="happy">Happy 😊</option>
+        <option value="sad">Sad 😔</option>
+        <option value="excited">Excited 🎉</option>
+      </select>
+
+      <button onclick="generateGreeting()">Greet Me</button>
+    </div>
+
+    <div id="message" class="message"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

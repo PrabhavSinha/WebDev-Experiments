@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Event Registration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg-shape shape1"></div>
+<div class="bg-shape shape2"></div>
+<div class="bg-shape shape3"></div>
+
+<div class="form-wrapper">
+    <h2>Community Event Registration</h2>
+
+    <form class="registration-form">
+        
+        <div class="form-group full">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group full">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="yourname@example.com" required>
+        </div>
+
+        <div class="form-group half">
+            <label for="event">Select Event</label>
+            <select id="event" required>
+                <option value="">Choose an event...</option>
+                <option value="workshop">Workshop</option>
+                <option value="seminar">Seminar</option>
+                <option value="sports">Sports Activity</option>
+            </select>
+        </div>
+
+        <div class="form-group half">
+            <label for="time">Preferred Time</label>
+            <select id="time" required>
+                <option value="">Select a time...</option>
+                <option value="morning">Morning</option>
+                <option value="afternoon">Afternoon</option>
+                <option value="evening">Evening</option>
+            </select>
+        </div>
+
+        <div class="preferences full">
+            <span class="pref-title">Preferences</span>
+
+            <label class="check-item">
+                <input type="checkbox" name="notify">
+                <span class="label-text">Email Notifications</span>
+            </label>
+
+            <label class="check-item">
+                <input type="checkbox" name="materials">
+                <span class="label-text">Printed Materials</span>
+            </label>
+        </div>
+
+        <button type="submit" class="submit-btn">Register Now</button>
+    </form>
+</div>
+
+</body>
+</html>

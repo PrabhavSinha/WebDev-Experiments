@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Theme Switcher Layout</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="light">
+
+  <header class="header">
+    <h1>Startup Dashboard</h1>
+    <button id="themeToggle">Switch Theme</button>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Reusable Styles</h2>
+      <p>
+        This layout uses CSS variables to maintain consistent typography,
+        spacing, and color schemes across themes.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>SCSS-inspired Structure</h2>
+      <p>
+        Variables, reusable blocks, and nested logic keep styles clean and scalable.
+      </p>
+    </section>
+  </main>
+
+  <script>
+    const btn = document.getElementById("themeToggle");
+    btn.addEventListener("click", () => {
+      const body = document.body;
+      body.dataset.theme =
+        body.dataset.theme === "light" ? "dark" : "light";
+    });
+  </script>
+
+</body>
+</html>
